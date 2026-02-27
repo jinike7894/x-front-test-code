@@ -1,0 +1,58 @@
+{
+  "hash": "c70731c8",
+  "configHash": "f6345509",
+  "lockfileHash": "b14751ef",
+  "browserHash": "82c988c1",
+  "optimized": {
+    "crypto-js": {
+      "src": "../../../../../node_modules/crypto-js/index.js",
+      "file": "crypto-js.js",
+      "fileHash": "8f7d58bf",
+      "needsInterop": true
+    },
+    "fingerprintjs2": {
+      "src": "../../../../../node_modules/fingerprintjs2/fingerprint2.js",
+      "file": "fingerprintjs2.js",
+      "fileHash": "232df070",
+      "needsInterop": true
+    },
+    "uview-plus": {
+      "src": "../../../../../node_modules/uview-plus/index.js",
+      "file": "uview-plus.js",
+      "fileHash": "ebf0a67c",
+      "needsInterop": false
+    },
+    "qrcode": {
+      "src": "../../../../../node_modules/qrcode/lib/browser.js",
+      "file": "qrcode.js",
+      "fileHash": "cdbcbc75",
+      "needsInterop": true
+    },
+    "html2canvas": {
+      "src": "../../../../../node_modules/html2canvas/dist/html2canvas.esm.js",
+      "file": "html2canvas.js",
+      "fileHash": "ec531a6f",
+      "needsInterop": false
+    },
+    "xgplayer": {
+      "src": "../../../../../node_modules/xgplayer/es/index.js",
+      "file": "xgplayer.js",
+      "fileHash": "2ff27c4a",
+      "needsInterop": false
+    },
+    "xgplayer-hls": {
+      "src": "../../../../../node_modules/xgplayer-hls/es/index.js",
+      "file": "xgplayer-hls.js",
+      "fileHash": "a45ba0d4",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-QNNMEA7A": {
+      "file": "chunk-QNNMEA7A.js"
+    },
+    "chunk-3EJPJMEH": {
+      "file": "chunk-3EJPJMEH.js"
+    }
+  }
+}

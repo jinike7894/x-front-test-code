@@ -1,0 +1,1 @@
+import{g as a}from"./index.031cn0.js";const t=a();function e(){const t=a();t.globalData.pageDepth++,history.pushState({depth:t.globalData.pageDepth},null,document.URL)}void 0===t.globalData.pageDepth&&(t.globalData.pageDepth=0);export{e as i};

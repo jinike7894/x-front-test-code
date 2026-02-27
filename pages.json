@@ -1,0 +1,185 @@
+// mfkp
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [{
+			"path": "pages/index/index",
+			"style": {
+				"keepAlive": true,
+				"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u662f\u4f60\u60f3\u8981\u7684\u5c31\u662f\u64b8"
+			}
+		},
+		{
+			"path": "pages/hlPage/index",
+			"style": {
+				"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u9ed1\u6599\u5403\u74dc"
+			}
+		},
+			{
+				"path": "pages/index/video",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u89c6\u9891\u64ad\u653e"
+				}
+			},
+			{
+				"path": "pages/index/cgRead",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u9605\u8bfb"
+				}
+			},
+			{
+				"path": "pages/index/search",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u641c\u7d22"
+				}
+			},
+			{
+				"path": "pages/index/searchResult",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u641c\u7d22\u7ed3\u679c"
+				}
+			},
+			{
+				"path": "pages/found/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u53d1\u73b0"
+				}
+			},
+			{
+				"path": "pages/shortVideo/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u77ed\u89c6\u9891"
+				}
+			},
+			{
+				"path": "pages/collect/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u6536\u85cf"
+				}
+			},
+			{
+				"path": "pages/zqyx/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u8d5a\u94b1\u6e38\u620f"
+				}
+			},
+			{
+				"path": "pages/comic/index",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u6f2b\u753b"
+				}
+			},
+			{
+				"path": "pages/comic/comicRead",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u9605\u8bfb"
+				}
+			},
+			{
+				"path": "pages/common/read",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u9605\u8bfb"
+				}
+			},
+			{
+				"path": "pages/novel/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u5c0f\u8bf4"
+				}
+			},
+			{
+				"path": "pages/mine/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u6211\u7684"
+				}
+			},
+			{
+				"path": "pages/mine/login",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u767b\u5f55"
+				}
+			},
+			{
+				"path": "pages/mine/history",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u5386\u53f2\u8bb0\u5f55"
+				}
+			},
+			{
+				"path": "pages/found/detail",
+				"style": {
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u53d1\u73b0\u8be6\u60c5"
+				}
+			},
+			{
+				"path": "pages/xsmhPage/index",
+				"style": {
+					"keepAlive": true,
+					"navigationBarTitleText": "\u006d\u0066\u006b\u0070\u002d\u5c0f\u8bf4\u6f2b\u753b"
+				}
+			}
+		],
+		"tabBar": {
+			"color": "#999999",
+			"selectedColor": "#FC2067",
+			"backgroundColor": "#FFFFFF",
+			"borderStyle": "black",
+			"list": [
+
+
+				{
+					"pagePath": "pages/index/index",
+					"text": "看片",
+					"iconPath": "static/tabbar/av.png",
+					"selectedIconPath": "static/tabbar/av_a.png"
+				},
+				{
+					"pagePath": "pages/found/index",
+					"text": "发现",
+					"iconPath": "static/tabbar/fx.png",
+					"selectedIconPath": "static/tabbar/fx_a.png"
+				},
+				{
+					"pagePath": "pages/zqyx/index",
+					"text": "\u8d5a\u94b1\u6e38\u620f",
+					"iconPath": "static/tabbar/yx.png",
+					"selectedIconPath": "static/tabbar/yx_a.png"
+				},
+				{
+					"pagePath": "pages/xsmhPage/index",
+					"text": "小说漫画",
+					"iconPath": "static/tabbar/xs.png",
+					"selectedIconPath": "static/tabbar/xs_a.png"
+				},
+				// {
+				//   "pagePath": "pages/collect/index",
+				//   "text": "收藏",
+				//   "iconPath": "static/tabbar/sc.png",
+				//   "selectedIconPath": "static/tabbar/sc_a.png"
+				// },
+				{
+					"pagePath": "pages/mine/index",
+					"text": "我的",
+					"iconPath": "static/tabbar/wd.png",
+					"selectedIconPath": "static/tabbar/wd_a.png"
+				}
+			]
+		},
+
+		"app-plus": {
+			"softinputMode": "adjustResize"
+		}
+	}
